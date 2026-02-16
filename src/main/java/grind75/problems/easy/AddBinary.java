@@ -1,5 +1,7 @@
 package grind75.problems.easy;
 
+import java.util.Arrays;
+
 /**
  * LeetCode #67 - Add Binary
  *
@@ -30,9 +32,90 @@ package grind75.problems.easy;
  */
 public class AddBinary {
 
+    public int manualBinaryStringToInt(String bin) {
+        int sum = 0;
+        for (int i = 0; i < bin.length(); i ++) {
+            int coefficient = Character.getNumericValue(bin.charAt(i));
+            System.out.println("coef: " + coefficient);
+            int power = bin.length() - i - 1;
+            double x  = Math.pow((double)2, (double)power);
+            sum = sum + ( coefficient * (int)x);
+        }
+        return sum;
+    }
+
+
+    public String manualIntToBinary(int a) {
+        if (a == 0) {
+            return "0";
+        }
+        int dividend = a;
+        // the base/radix
+        int divisor = 2;
+        int quotient = -1;
+        String bin = "";
+        while(dividend != 0) {
+            int remainder = dividend % divisor;
+            bin = String.valueOf(remainder) + bin;
+            dividend = dividend / divisor;
+        }
+        System.out.println("bin");
+        return bin;
+    }
+
+
+    public int[] halfAdder(int binaryA, int binaryB) {
+        int logicXor = binaryA ^ binaryB;
+        int logicAnd = binaryA & binaryB;
+
+        int halfAdderRes[] = {logicXor, logicAnd};
+        return halfAdderRes;
+    }
+
+    public int[] fullAdder(int binaryA, int binaryB, int binaryCarry) {
+        int[] halfAdderOneRes = halfAdder(binaryA, binaryB);
+        int[] halfAdderTwoRes = halfAdder(halfAdderOneRes[0], binaryCarry);
+
+        int fullAdderS = halfAdderTwoRes[0];
+        int fullAdderC = halfAdderOneRes[1] | halfAdderTwoRes[1];
+        return new int[] {fullAdderS, fullAdderC};
+    }
+
+
     public String addBinary(String a, String b) {
-        // TODO: implement your solution here
-        throw new UnsupportedOperationException("Not implemented yet");
+        String aPadded = a;
+        String bPadded = b;
+
+        int maxLen = Math.max(aPadded.length(), bPadded.length());
+        System.out.println("maxlen: " + maxLen);
+        if (a.length() < maxLen) {
+            aPadded = String.format("%" + maxLen + "s", a).replace(' ', '0');
+        }
+        System.out.println("aPadded: " + aPadded);
+
+        if (b.length() < maxLen) {
+            bPadded = String.format("%" + maxLen + "s", b).replace(' ', '0');
+        }
+        System.out.println("bPadded: " + bPadded);
+
+        int index = aPadded.length() - 1;
+        int carry = 0;
+        String finalRes = "";
+        do {
+            int addendOne = Character.getNumericValue(aPadded.charAt(index));
+            int addendTwo = Character.getNumericValue(bPadded.charAt(index));
+            System.out.println(String.format("Adding %d and %d", addendOne, addendTwo));
+            int[] fullAdderRes = fullAdder(addendOne, addendTwo, carry);
+            finalRes = String.valueOf(fullAdderRes[0]) + finalRes;
+            carry = fullAdderRes[1];
+            index--;
+        } while (index != -1);
+
+        if (carry == 1) {
+            finalRes = "1" + finalRes;
+        }
+
+        return finalRes;
     }
 
     public static void main(String[] args) {
