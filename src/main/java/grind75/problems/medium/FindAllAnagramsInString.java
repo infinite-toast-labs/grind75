@@ -40,6 +40,19 @@ import java.util.List;
  *
  * - 1 <= s.length, p.length <= 3 * 10^4
  * - s and p consist of lowercase English letters.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class FindAllAnagramsInString {
 

@@ -34,6 +34,19 @@ import java.util.Arrays;
  * - 1 <= intervals.length <= 10^4
  * - intervals[i].length == 2
  * - 0 <= starti <= endi <= 10^4
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MergeIntervals {
 

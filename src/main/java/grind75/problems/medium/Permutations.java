@@ -33,6 +33,19 @@ import java.util.List;
  * - 1 <= nums.length <= 6
  * - -10 <= nums[i] <= 10
  * - All the integers of nums are unique.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class Permutations {
 

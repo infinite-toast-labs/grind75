@@ -38,6 +38,19 @@ import grind75.common.ListNode;
  * - -10^4 <= lists[i][j] <= 10^4
  * - lists[i] is sorted in ascending order.
  * - The sum of lists[i].length will not exceed 10^4.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MergeKSortedLists {
 

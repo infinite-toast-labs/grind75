@@ -43,6 +43,19 @@ import grind75.common.TreeNode;
  * - All Node.val are unique.
  * - p != q
  * - p and q will exist in the BST.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class LowestCommonAncestorBST {
 

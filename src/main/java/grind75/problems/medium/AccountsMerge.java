@@ -57,6 +57,19 @@ import java.util.List;
  * - 1 <= accounts[i][j].length <= 30
  * - accounts[i][0] consists of English letters.
  * - accounts[i][j] (for j > 0) is a valid email.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class AccountsMerge {
 

@@ -38,6 +38,19 @@ package grind75.problems.hard;
  * - '-' could be used as a unary operation (i.e., "-1" and "-(2 + 3)" is valid).
  * - There will be no two consecutive operators in the input.
  * - Every number and running calculation will fit in a signed 32-bit integer.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class BasicCalculator {
 

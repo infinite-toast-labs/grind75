@@ -37,6 +37,19 @@ package grind75.problems.medium;
  * - 1 <= m, n <= 6
  * - 1 <= word.length <= 15
  * - board and word consists of only lowercase and uppercase English letters.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class WordSearch {
 

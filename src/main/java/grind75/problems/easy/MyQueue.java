@@ -55,6 +55,19 @@ package grind75.problems.easy;
  * amortized O(1) time complexity? In other words, performing n operations
  * will take overall O(n) time even though one of those operations may take
  * longer.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MyQueue {
 

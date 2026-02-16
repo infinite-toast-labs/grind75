@@ -52,6 +52,19 @@ package grind75.problems.medium;
  * - 1 <= tokens.length <= 10^4
  * - tokens[i] is either an operator: "+", "-", "*", or "/", or an integer
  *   in the range [-200, 200].
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class EvaluateReversePolishNotation {
 

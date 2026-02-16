@@ -27,6 +27,19 @@ package grind75.problems.medium;
  *
  * - 1 <= s.length <= 1000
  * - s consist of only digits and English letters.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class LongestPalindromicSubstring {
 

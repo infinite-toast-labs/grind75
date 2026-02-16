@@ -39,6 +39,19 @@ import java.util.Arrays;
  *
  * Follow up: Could you come up with a one-pass algorithm using only constant
  * extra space?
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class SortColors {
 

@@ -30,6 +30,19 @@ package grind75.problems.hard;
  * - n == height.length
  * - 1 <= n <= 2 * 10^4
  * - 0 <= height[i] <= 10^5
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class TrappingRainWater {
 

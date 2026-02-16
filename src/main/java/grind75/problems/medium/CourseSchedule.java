@@ -42,6 +42,19 @@ package grind75.problems.medium;
  * - prerequisites[i].length == 2
  * - 0 <= ai, bi < numCourses
  * - All the pairs prerequisites[i] are unique.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class CourseSchedule {
 

@@ -54,6 +54,19 @@ package grind75.problems.hard;
  *   would you optimize your solution?
  * - If 99% of all integer numbers from the stream are in the range [0, 100],
  *   how would you optimize your solution?
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MedianFinder {
 

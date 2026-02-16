@@ -38,6 +38,19 @@ package grind75.problems.easy;
  *
  * - 1 <= s.length <= 10^4
  * - s consists of parentheses only '()[]{}'.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ValidParentheses {
 

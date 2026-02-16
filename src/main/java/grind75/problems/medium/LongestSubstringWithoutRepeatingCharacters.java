@@ -35,6 +35,19 @@ package grind75.problems.medium;
  *
  * - 0 <= s.length <= 5 * 10^4
  * - s consists of English letters, digits, symbols and spaces.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class LongestSubstringWithoutRepeatingCharacters {
 

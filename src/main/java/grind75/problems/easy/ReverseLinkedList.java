@@ -35,6 +35,19 @@ import grind75.common.ListNode;
  *
  * Follow up: A linked list can be reversed either iteratively or recursively.
  * Could you implement both?
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ReverseLinkedList {
 

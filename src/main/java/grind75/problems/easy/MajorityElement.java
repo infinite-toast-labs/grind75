@@ -32,6 +32,19 @@ package grind75.problems.easy;
  * - -10^9 <= nums[i] <= 10^9
  *
  * Follow-up: Could you solve the problem in linear time and in O(1) space?
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MajorityElement {
 

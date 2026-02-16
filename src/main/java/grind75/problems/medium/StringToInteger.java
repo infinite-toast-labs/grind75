@@ -49,6 +49,19 @@ package grind75.problems.medium;
  * - 0 <= s.length <= 200
  * - s consists of English letters (lower-case and upper-case), digits (0-9),
  *   ' ', '+', '-', and '.'.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class StringToInteger {
 

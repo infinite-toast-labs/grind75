@@ -35,6 +35,19 @@ import java.util.Arrays;
  * - 1 <= m * n <= 10^4
  * - mat[i][j] is either 0 or 1.
  * - There is at least one 0 in mat.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ZeroOneMatrix {
 

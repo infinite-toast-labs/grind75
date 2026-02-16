@@ -39,6 +39,19 @@ package grind75.problems.medium;
  * - n == height.length
  * - 2 <= n <= 10^5
  * - 0 <= height[i] <= 10^4
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ContainerWithMostWater {
 

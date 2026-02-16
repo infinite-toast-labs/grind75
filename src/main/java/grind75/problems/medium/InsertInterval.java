@@ -46,6 +46,19 @@ import java.util.Arrays;
  * - intervals is sorted by starti in ascending order.
  * - newInterval.length == 2
  * - 0 <= start <= end <= 10^5
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class InsertInterval {
 

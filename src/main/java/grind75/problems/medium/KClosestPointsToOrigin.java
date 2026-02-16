@@ -40,6 +40,19 @@ import java.util.Arrays;
  *
  * - 1 <= k <= points.length <= 10^4
  * - -10^4 <= xi, yi <= 10^4
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class KClosestPointsToOrigin {
 

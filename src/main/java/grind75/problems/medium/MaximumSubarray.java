@@ -36,6 +36,19 @@ package grind75.problems.medium;
  *
  * Follow up: If you have figured out the O(n) solution, try coding another
  * solution using the divide and conquer approach, which is more subtle.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MaximumSubarray {
 

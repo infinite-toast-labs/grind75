@@ -43,6 +43,19 @@ package grind75.problems.hard;
  * - s and t consist of uppercase and lowercase English letters.
  *
  * Follow up: Could you find an algorithm that runs in O(m + n) time?
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MinimumWindowSubstring {
 

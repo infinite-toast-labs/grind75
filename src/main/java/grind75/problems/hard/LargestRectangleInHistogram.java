@@ -30,6 +30,19 @@ package grind75.problems.hard;
  *
  * - 1 <= heights.length <= 10^5
  * - 0 <= heights[i] <= 10^4
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class LargestRectangleInHistogram {
 

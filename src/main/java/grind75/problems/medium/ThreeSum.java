@@ -43,6 +43,19 @@ import java.util.List;
  *
  * - 3 <= nums.length <= 3000
  * - -10^5 <= nums[i] <= 10^5
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ThreeSum {
 

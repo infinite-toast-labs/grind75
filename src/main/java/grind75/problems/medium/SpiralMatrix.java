@@ -30,6 +30,19 @@ import java.util.List;
  * - n == matrix[i].length
  * - 1 <= m, n <= 10
  * - -100 <= matrix[i][j] <= 100
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class SpiralMatrix {
 

@@ -49,6 +49,19 @@ package grind75.problems.medium;
  * - Methods pop, top and getMin operations will always be called on
  *   non-empty stacks.
  * - At most 3 * 10^4 calls will be made to push, pop, top, and getMin.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MinStack {
 

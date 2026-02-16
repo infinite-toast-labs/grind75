@@ -50,6 +50,19 @@ package grind75.problems.medium;
  * - 1 <= timestamp <= 10^7
  * - All the timestamps timestamp of set are strictly increasing.
  * - At most 2 * 10^5 calls will be made to set and get.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class TimeMap {
 

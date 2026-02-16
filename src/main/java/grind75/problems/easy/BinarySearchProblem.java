@@ -34,6 +34,19 @@ package grind75.problems.easy;
  * - -10^4 < nums[i], target < 10^4
  * - All the integers in nums are unique.
  * - nums is sorted in ascending order.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class BinarySearchProblem {
 

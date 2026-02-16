@@ -51,6 +51,19 @@ package grind75.problems.medium;
  * - 0 <= key <= 10^4
  * - 0 <= value <= 10^5
  * - At most 2 * 10^5 calls will be made to get and put.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class LRUCache {
 

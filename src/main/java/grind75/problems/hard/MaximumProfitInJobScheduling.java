@@ -42,6 +42,19 @@ package grind75.problems.hard;
  * - 1 <= startTime.length == endTime.length == profit.length <= 5 * 10^4
  * - 1 <= startTime[i] < endTime[i] <= 10^9
  * - 1 <= profit[i] <= 10^4
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MaximumProfitInJobScheduling {
 

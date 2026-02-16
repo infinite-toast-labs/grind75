@@ -33,6 +33,19 @@ package grind75.problems.easy;
  *
  * - 1 <= s.length <= 2000
  * - s consists of lowercase and/or uppercase English letters only.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class LongestPalindrome {
 

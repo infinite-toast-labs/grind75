@@ -39,6 +39,19 @@ package grind75.problems.medium;
  * - 1 <= tasks.length <= 10^4
  * - tasks[i] is an uppercase English letter.
  * - 0 <= n <= 100
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class TaskScheduler {
 

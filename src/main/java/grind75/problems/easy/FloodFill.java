@@ -53,6 +53,19 @@ package grind75.problems.easy;
  * - 0 <= image[i][j], color < 2^16
  * - 0 <= sr < m
  * - 0 <= sc < n
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class FloodFill {
 

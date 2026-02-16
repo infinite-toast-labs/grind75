@@ -44,6 +44,19 @@ package grind75.problems.medium;
  * - n == grid[i].length
  * - 1 <= m, n <= 10
  * - grid[i][j] is 0, 1, or 2.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class RottingOranges {
 

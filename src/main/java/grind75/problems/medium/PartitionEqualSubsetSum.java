@@ -30,6 +30,19 @@ package grind75.problems.medium;
  *
  * - 1 <= nums.length <= 200
  * - 1 <= nums[i] <= 100
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class PartitionEqualSubsetSum {
 

@@ -34,6 +34,19 @@ package grind75.problems.easy;
  *
  * Follow up: What if the inputs contain Unicode characters? How would you
  * adapt your solution to such a case?
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ValidAnagram {
 

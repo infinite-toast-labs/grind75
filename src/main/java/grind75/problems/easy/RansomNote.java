@@ -32,6 +32,19 @@ package grind75.problems.easy;
  *
  * - 1 <= ransomNote.length, magazine.length <= 10^5
  * - ransomNote and magazine consist of lowercase English letters.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class RansomNote {
 

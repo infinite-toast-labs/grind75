@@ -41,6 +41,19 @@ package grind75.problems.easy;
  *
  * Follow-up: Can you come up with an algorithm that is less than O(n^2)
  * time complexity?
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class TwoSum {
 

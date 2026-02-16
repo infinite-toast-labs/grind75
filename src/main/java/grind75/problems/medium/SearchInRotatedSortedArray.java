@@ -44,6 +44,19 @@ package grind75.problems.medium;
  * - All values of nums are unique.
  * - nums is an ascending array that is possibly rotated.
  * - -10^4 <= target <= 10^4
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class SearchInRotatedSortedArray {
 

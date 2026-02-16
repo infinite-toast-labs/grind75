@@ -38,6 +38,19 @@ package grind75.problems.medium;
  * - 1 <= coins.length <= 12
  * - 1 <= coins[i] <= 2^31 - 1
  * - 0 <= amount <= 10^4
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class CoinChange {
 

@@ -49,6 +49,19 @@ package grind75.problems.medium;
  * - word and prefix consist only of lowercase English letters.
  * - At most 3 * 10^4 calls in total will be made to insert, search, and
  *   startsWith.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class Trie {
 

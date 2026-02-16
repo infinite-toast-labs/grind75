@@ -30,6 +30,19 @@ package grind75.problems.easy;
  *
  * - 1 <= nums.length <= 10^5
  * - -10^9 <= nums[i] <= 10^9
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ContainsDuplicate {
 

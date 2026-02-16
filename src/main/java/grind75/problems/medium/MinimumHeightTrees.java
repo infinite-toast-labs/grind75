@@ -45,6 +45,19 @@ import java.util.List;
  * - ai != bi
  * - All the pairs (ai, bi) are distinct.
  * - The given input is guaranteed to be a tree and there will be no repeated edges.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class MinimumHeightTrees {
 

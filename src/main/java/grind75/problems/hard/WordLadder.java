@@ -51,6 +51,19 @@ import java.util.List;
  * - beginWord, endWord, and wordList[i] consist of lowercase English letters.
  * - beginWord != endWord
  * - All the words in wordList are unique.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class WordLadder {
 

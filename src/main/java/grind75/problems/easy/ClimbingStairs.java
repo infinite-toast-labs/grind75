@@ -35,6 +35,19 @@ package grind75.problems.easy;
  * Constraints:
  *
  * - 1 <= n <= 45
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ClimbingStairs {
 

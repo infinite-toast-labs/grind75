@@ -74,6 +74,19 @@ import java.util.Arrays;
  * - There are no repeated edges and no self-loops in the graph.
  * - The Graph is connected and all nodes can be visited starting from the
  *   given node.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class CloneGraph {
 

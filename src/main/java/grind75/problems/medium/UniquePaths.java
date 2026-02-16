@@ -36,6 +36,19 @@ package grind75.problems.medium;
  * Constraints:
  *
  * - 1 <= m, n <= 100
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class UniquePaths {
 

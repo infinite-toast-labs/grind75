@@ -39,6 +39,19 @@ package grind75.problems.easy;
  * Constraints:
  *
  * - 1 <= bad <= n <= 2^31 - 1
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class FirstBadVersion {
 

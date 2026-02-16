@@ -35,6 +35,19 @@ import grind75.common.TreeNode;
  * - Each value of inorder also appears in preorder.
  * - preorder is guaranteed to be the preorder traversal of the tree.
  * - inorder is guaranteed to be the inorder traversal of the tree.
+ *
+ * ─────────────────────────────────────────────
+ * Notes:
+ *
+ * Intuition:
+ *
+ *
+ * Approach:
+ *
+ *
+ * Complexity:
+ * - Time:
+ * - Space:
  */
 public class ConstructBinaryTreeFromPreorderAndInorder {
 
